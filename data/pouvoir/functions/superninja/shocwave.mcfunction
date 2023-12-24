@@ -20,3 +20,5 @@ schedule clear pouvoir:superninja/shocwave
 #scoreboard players set @a[scores={superninja-use=10}] superninja-use 0
 
 #super saut cinétique
+
+#çamarche
