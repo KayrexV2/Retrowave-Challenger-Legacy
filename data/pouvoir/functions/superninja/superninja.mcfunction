@@ -9,13 +9,14 @@ execute as @a[scores={sneak=20,superninjaCooldown=1}] at @s run effect give @s s
 effect give @a[scores={sneak=20..,superninjaCooldown=1}] resistance 7 2 false
 
 #execute as @a[scores={sneak=22,superninjaCooldown=1}] at @s anchored eyes positioned as @e[sort=nearest,limit=1,tag=mob] facing entity @s eyes run tp @s ^ ^ ^2.5
+
+
 execute as @a[scores={sneak=22,superninjaCooldown=1}] at @s anchored eyes positioned as @e[sort=nearest,limit=1,tag=mob] if block ~ ~ ~ air facing entity @s eyes run tp @s ^ ^ ^2.5
 
 execute as @a[scores={sneak=22,superninjaCooldown=1}] at @s run function pouvoir:superninja/shocwave
 execute as @a[scores={sneak=22..25,superninjaCooldown=1}] at @s run playsound minecraft:entity.lightning_bolt.thunder weather @s ~ ~ ~ 1 1.5
 
 
-#execute as @a[scores={sneak=22..}] run schedule clear pouvoir:superninja/superninja
 execute as @a[scores={sneak=22..25,superninjaCooldown=1}] at @s run scoreboard players set @s superninjaCooldown 2
 
 execute as @a[scores={sneak=22..25,superninjaCooldown=1}] at @s run scoreboard players set @s sneak 0
