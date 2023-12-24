@@ -1,0 +1,59 @@
+{
+    "format_version": "1.19.4",
+    "minecraft:item": {
+      "description": {
+        "identifier": "retrowavechallenger:frost",
+        "category": "items",
+        "display_name": {
+          "text": "Frost"
+        }
+      },
+      "components": {
+        "minecraft:icon": {
+          "texture": "minecraft:item/diamond_sword"
+        },
+        "minecraft:max_stack_size": 1,
+        "minecraft:item_modifier": {
+          "function": "retrowavechallenger:armes/functions/epe/frost"
+        },
+        "minecraft:hand_equipped": true,
+        "minecraft:use_animation": "minecraft:sword",
+        "minecraft:tool_type": "sword",
+        "minecraft:item_flags": [
+          "hide_enchantments",
+          "hide_attributes"
+        ],
+        "minecraft:lore": [
+          { "text": "A sword imbued with the power of frost" }
+        ],
+        "minecraft:vanilla": {
+          "is_experimental": true
+        },
+        "minecraft:attributes": [
+          {
+            "name": "generic.attack_speed",
+            "base": -2.4,
+            "modifiers": [
+              {
+                "name": "generic.attack_speed",
+                "amount": -2.4,
+                "operation": "addition"
+              }
+            ]
+          },
+          {
+            "name": "generic.attack_damage",
+            "base": 6.0,
+            "modifiers": [
+              {
+                "name": "generic.attack_damage",
+                "amount": 6.0,
+                "operation": "addition"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+  
