@@ -1,16 +1,17 @@
 execute as @a[scores={sneak=5,superninjaCooldown=1}] at @s facing entity @e[sort=nearest,limit=1,tag=mob] feet run tp @s ^ ^ ^ facing entity @e[sort=nearest,limit=1,tag=mob] feet
 execute as @a[scores={sneak=5,superninjaCooldown=1}] at @s run playsound minecraft:block.amethyst_block.resonate master @a ~ ~ ~ 1 1 1
 
-execute as @a[scores={sneak=10,superninjaCooldown=1}] run effect give @s speed 1 2 true
+execute as @a[scores={sneak=13,superninjaCooldown=1}] run effect give @s speed 1 2 true
 
-execute as @a[scores={sneak=13,superninjaCooldown=1}] run effect give @s speed 1 3 true
-execute as @a[scores={sneak=15,superninjaCooldown=1}] run effect give @s speed 1 4 true
+execute as @a[scores={sneak=16,superninjaCooldown=1}] run effect give @s speed 1 3 true
+execute as @a[scores={sneak=19,superninjaCooldown=1}] run effect give @s speed 1 4 true
 
 
 effect give @a[scores={sneak=21..,superninjaCooldown=1}] resistance 7 2 false
 
 #execute as @a[scores={sneak=22,superninjaCooldown=1}] at @s anchored eyes positioned as @e[sort=nearest,limit=1,tag=mob] facing entity @s eyes run tp @s ^ ^ ^2.5
 
+effect clear @a[scores={sneak=23..,superninjaCooldown=1}] speed
 
 execute as @a[scores={sneak=23,superninjaCooldown=1}] at @s anchored eyes positioned as @e[sort=nearest,limit=1,tag=mob] if block ~ ~ ~ air facing entity @s eyes run tp @s ^ ^ ^2.5
 
