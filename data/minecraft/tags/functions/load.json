@@ -1,7 +1,8 @@
 {
     "values": [
         "pouvoir:superninja/init",
-        "pouvoir:superninja/cooldown"
+        "pouvoir:darkvador/initdv",
+        "weapons:init"
         
     ]
 }
