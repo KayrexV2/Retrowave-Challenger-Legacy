@@ -1,0 +1,22 @@
+# tourner machine
+execute as @e[type=minecraft:item_display,name="bouclier"] at @s run tp @s ~ ~ ~ ~1 ~
+
+# score st stbalise_sol
+scoreboard players add @e[type=armor_stand,tag=stbalise_sol,tag=!finboucle] st 1
+
+# pied summon
+execute as @e[type=armor_stand,tag=stbalise,nbt={OnGround:1b}] at @s run summon armor_stand ~ ~ ~ {CustomName:'{"text":"Coeur énergétique"}',Invisible:1b,Invulnerable:1b,Tags:["stbalise_sol","markerstbalise"]}
+
+#tuer les anciens skin
+execute as @e[type=armor_stand,tag=stbalise_sol] run kill @e[type=armor_stand,tag=stbalise]
+
+execute as @e[type=armor_stand,tag=stbalise_sol,tag=!stbaliseur_skin] at @s run summon item_display ~ ~0.28 ~ {CustomName:'{"text":"stbalise_pied_ouvert"}',item:{id:"minecraft:warped_fungus_on_a_stick",Count:1b,tag:{CustomModelData:10002}},display:"gui",transformation:{translation:[0f,0f,0f],left_rotation:[0f,0f,0f,1f],scale:[2.7f,2.7f,2.7f],right_rotation:[0f,0f,0f,1f]}}
+execute as @e[type=armor_stand,tag=stbalise_sol] run kill @e[type=item_display,tag=stbalise_beau]
+
+# summon new skin
+execute as @e[type=item_display,name="stbalise_pied_ouvert"] run tag @e[type=armor_stand,tag=stbalise_sol] add stbaliseur_skin
+
+# fin
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=20},tag=!antiondechoc] run function pouvoir:soutiens/onde_de_choque
+
+execute if entity @e[type=armor_stand, tag=markerstbalise] run schedule function pouvoir:soutiens/boucle 1t 
