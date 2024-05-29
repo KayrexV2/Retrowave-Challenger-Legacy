@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "boire_potion_saut": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "item": "minecraft:potion",
+          "nbt": "{bk:1b}"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pouvoir:berserker/ulti"
+  }
+}

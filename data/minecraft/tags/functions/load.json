@@ -2,7 +2,8 @@
     "values": [
         "pouvoir:superninja/init",
         "pouvoir:darkvador/initdv",
-        "weapons:init"
-        
+        "weapons:init",
+        "ui:init",
+        "utilitaire:init"
     ]
 }

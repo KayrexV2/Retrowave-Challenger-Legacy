@@ -17,3 +17,33 @@ scoreboard players set @a arbalete 0
 
 scoreboard objectives add reculearme dummy
 scoreboard players set @a reculearme 0
+
+scoreboard objectives add clickdroit minecraft.used:minecraft.warped_fungus_on_a_stick
+
+scoreboard objectives add pkkill dummy
+scoreboard objectives add pkcd dummy
+
+scoreboard objectives add ae dummy
+scoreboard objectives add aekill dummy
+
+scoreboard objectives add af dummy
+scoreboard objectives add afkill dummy
+
+scoreboard objectives add mg dummy
+scoreboard objectives add mgkill dummy
+
+scoreboard objectives add v21 dummy
+scoreboard objectives add v21kill dummy
+
+scoreboard objectives add mk dummy
+scoreboard objectives add mkkill dummy
+
+scoreboard objectives add arcdetect minecraft.used:minecraft.bow
+scoreboard objectives add rc dummy
+
+scoreboard objectives add sniperkill dummy
+
+scoreboard objectives add mainkill dummy
+
+tag @a remove pk1use2
+tag @a remove pk1use

@@ -19,14 +19,8 @@ effect give @a[scores={sneak=21..,superninjaCooldown=4}] resistance 7 2 false
 
 effect clear @a[scores={sneak=23..,superninjaCooldown=4}] speed
 
-execute as @a[scores={sneak=23,superninjaCooldown=4}] at @s anchored eyes positioned as @e[sort=nearest,limit=1,tag=mob] if block ~ ~ ~ air facing entity @s eyes run tp @s ^ ^ ^2.5
+execute as @a[scores={sneak=23,superninjaCooldown=4}] at @s anchored eyes positioned as @e[sort=nearest,limit=1,tag=mob] if block ~ ~ ~ #utilitaire:air facing entity @s eyes run tp @s ^ ^ ^2.5
+execute as @a[scores={sneak=23,superninjaCooldown=4}] at @s unless block ~ ~ ~ #utilitaire:air run function utilitaire:tp_air
+
 execute as @a[scores={sneak=23,superninjaCooldown=4}] run scoreboard players set @s superninjaCooldown 5
 execute as @a[scores={sneak=23,superninjaCooldown=5}] at @s run schedule function pouvoir:superninja/shocwave 2t
-
-
-#execute as @a[scores={sneak=23..25,superninjaCooldown=5}] at @s run scoreboard players set @s superninjaCooldown 2
-
-execute as @a[scores={sneak=23..25,superninjaCooldown=2}] at @s run scoreboard players set @s sneak 0
-
-schedule function pouvoir:superninja/superninja 1t
-

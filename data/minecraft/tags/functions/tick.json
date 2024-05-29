@@ -1,5 +1,6 @@
 {
     "values": [
-        "pouvoir:tick"
+        "pouvoir:tick",
+        "ui:main"
     ]
 }

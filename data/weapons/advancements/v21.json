@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "eye": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "item": [
+            "minecraft:ender_eye"
+          ],
+          "nbt": "{v21:1b}"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "weapons:v-21/v-21"
+  }
+}

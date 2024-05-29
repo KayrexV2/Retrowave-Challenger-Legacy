@@ -19,7 +19,7 @@
               "predicate": {
                 "equipment": {
                   "mainhand": {
-                    "nbt": "{display:{Name:'{\"text\":\"Protokol-41\"}'}}"
+                    "nbt": "{pk1:1b}"
                   }
                 }
               }
@@ -29,7 +29,7 @@
       }
     },
     "rewards": {
-      "function": "weapons:protokole-41/protokole"
+      "function": "weapons:protokole_41/protokole"
     }
   }
   

@@ -1,0 +1,32 @@
+#fin de boucle
+tag @s add finboucle
+scoreboard players set @s st 0
+schedule clear pouvoir:soutiens/boucle
+
+#changement skin
+execute as @e[type=armor_stand,tag=stbalise_sol] run kill @e[type=item_display,name="stbalise_pied_ouvert"]
+execute as @e[type=armor_stand,tag=stbalise_sol] at @s run summon item_display ~ ~0.28 ~ {CustomName:'{"text":"stbalise_bouclier_ouvert"}',item:{id:"minecraft:warped_fungus_on_a_stick",Count:1b,tag:{CustomModelData:10003}},display:"gui",transformation:{translation:[0f,0f,0f],left_rotation:[0f,0f,0f,1f],scale:[2.7f,2.7f,2.7f],right_rotation:[0f,0f,0f,1f]}}
+
+
+
+execute as @e[type=armor_stand,tag=stbalise_sol] at @s run summon item_display ~ ~0.52 ~ {CustomName:'{"text":"bouclier"}',item:{id:"minecraft:rabbit_foot",Count:1b,tag:{CustomModelData:10004}},display:"gui",transformation:{translation:[0f,1f,0f],left_rotation:[0f,0f,0f,1f],scale:[6.5f,6.5f,6.5f],right_rotation:[0f,0f,0f,1f]}}
+execute as @e[type=armor_stand,tag=stbalise_sol] at @s if block ~ ~1.5 ~ #utilitaire:air run setblock ~ ~1.5 ~ light
+
+# onde de choque
+execute as @e[type=armor_stand,tag=stbalise_sol] at @s run execute as @e[tag=sttarget,dx=7.5,dy=7.5,dz=7.5] run data modify entity @s Motion set value [0.8,0.8,0.8]
+execute as @e[type=armor_stand,tag=stbalise_sol] at @s run execute as @e[tag=sttarget,dx=-7.5,dy=7.5,dz=-7.5] run data modify entity @s Motion set value [-0.8,0.8,-0.8]
+execute as @e[type=armor_stand,tag=stbalise_sol] at @s run execute as @e[tag=sttarget,dx=-7.5,dy=7.5,dz=7.5] run data modify entity @s Motion set value [-0.8,0.8,0.8]
+execute as @e[type=armor_stand,tag=stbalise_sol] at @s run execute as @e[tag=sttarget,dx=7.5,dy=7.5,dz=-7.5] run data modify entity @s Motion set value [0.8,0.8,-0.8]
+
+execute as @e[type=armor_stand,tag=stbalise_sol] at @s run execute as @e[type=arrow,tag=!aftrack,tag=!aetrack,distance=..7.5,tag=!sya,nbt=!{inGround:1b},tag=!hsarrow] run particle dust 0.486 0.776 1 2 ~ ~ ~ 0.1 0.1 0.1 0.01 2 force
+execute as @e[type=armor_stand,tag=stbalise_sol] at @s run kill @e[type=arrow,tag=!aftrack,tag=!aetrack,distance=..7.5,tag=!sya,nbt=!{inGround:1b},tag=!hsarrow]
+
+#ia 
+execute as @e[tag=mob,tag=sttarget] run data merge entity @s {NoAI:0b}
+tag @e[tag=sttarget] remove sttarget
+
+# fin
+schedule function pouvoir:soutiens/bouclier 5t
+
+
+
