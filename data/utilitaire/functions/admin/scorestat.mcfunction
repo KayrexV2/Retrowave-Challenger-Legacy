@@ -1,6 +1,6 @@
 # player1
 execute as @a[tag=player1] run scoreboard objectives setdisplay sidebar stat-admin-player1
-execute as github run say feur
+
 scoreboard players operation dvcd stat-admin-player1 = @a[tag=player1] dvcd
 scoreboard players operation bk stat-admin-player1 = @a[tag=player1] bk
 scoreboard players operation clickdroit stat-admin-player1 = @a[tag=player1] clickdroit
