@@ -30,6 +30,7 @@ scoreboard objectives add af dummy
 scoreboard objectives add afkill dummy
 
 scoreboard objectives add mg dummy
+scoreboard players set @a mg 0
 scoreboard objectives add mgkill dummy
 
 scoreboard objectives add v21 dummy

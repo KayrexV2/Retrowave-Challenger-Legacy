@@ -2,8 +2,8 @@
 execute as @s[scores={mana=6..,mg=0}] run tag @s add mguse
 
 execute at @s[tag=mguse] run particle explosion ^ ^1 ^1 1 1 1 1 2
-execute at @s[tag=mguse] run playsound entity.dragon_fireball.explode ambient @s ~ ~ ~ 1 1 1
-execute at @s[tag=mguse] run playsound block.anvil.land ambient @s ~ ~ ~ 0.9 1
+execute at @s[tag=mguse] run playsound entity.dragon_fireball.explode ambient @a ~ ~ ~ 1 1 1
+execute at @s[tag=mguse] run playsound block.anvil.land ambient @a ~ ~ ~ 0.9 1
 
 
 # orientation detect

@@ -8,8 +8,8 @@ tag @e[tag=mob,tag=sniptarget_sneak] remove sniptarget_sneak
 tag @s[scores={mana=16..},tag=!snipcd] add snipfire
 
 # son
-execute as @s[scores={mana=16..},tag=snipfire,tag=!snipcd] at @s run playsound minecraft:block.beacon.deactivate ambient Kayrex1 ~ ~ ~ 0.7 0.5
-execute as @s[scores={mana=16..},tag=snipfire,tag=!snipcd] at @s run playsound entity.dragon_fireball.explode ambient Kayrex1 ~ ~ ~ 0.3 0.8
+execute as @s[scores={mana=16..},tag=snipfire,tag=!snipcd] at @s run playsound minecraft:block.beacon.deactivate ambient @a ~ ~ ~ 0.7 0.5
+execute as @s[scores={mana=16..},tag=snipfire,tag=!snipcd] at @s run playsound entity.dragon_fireball.explode ambient @a ~ ~ ~ 0.3 0.8
 
 # check position et boucle skop
 execute as @s[scores={mana=16..},tag=snipfire,tag=!snipcd] if predicate utilitaire:sneak at @s anchored eyes positioned ^ ^-0.2 ^0.4 run function weapons:sniper/sniperraysneak

@@ -1,5 +1,5 @@
-execute as @a[scores={superninjaCooldown=5}] at @s run playsound block.beacon.deactivate ambient @s ~ ~ ~ 100 0.2
-execute as @a[scores={superninjaCooldown=5}] at @s run playsound minecraft:entity.lightning_bolt.thunder ambient @s ~ ~ ~ 100 1.5
+execute as @a[scores={superninjaCooldown=5}] at @s run playsound block.beacon.deactivate ambient @a ~ ~ ~ 100 0.2
+execute as @a[scores={superninjaCooldown=5}] at @s run playsound minecraft:entity.lightning_bolt.thunder ambient @a ~ ~ ~ 100 1.5
 
 # particule arrive
 execute at @a[scores={superninjaCooldown=5}] positioned ^ ^-0.5 ^2.5 run particle minecraft:explosion ~ ~ ~ 0.01 0.01 0.01 0.01 5
