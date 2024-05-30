@@ -16,11 +16,11 @@ execute as @e[type=area_effect_cloud,name="pk1"] at @s unless block ~ ~ ~ #utili
 execute as @e[type=area_effect_cloud,name="pk1"] at @s unless block ~ ~ ~ #utilitaire:air run tag @s add pkmure
 
 # dgts
-execute as @e[type=area_effect_cloud,name="pk",tag=!pkmure] at @s run execute as @e[tag=mob,dx=1.25,dz=1.25,dy=1.4] run tag @s add pk
-execute as @e[tag=mob,tag=pk] run damage @s 20.5 player_attack by @a[scores={rc=1..},tag=!pkcd,tag=pk1use,limit=1,sort=nearest]
+execute as @e[type=area_effect_cloud,name="pk",tag=!pkmure] at @s run execute as @e[tag=mob,dx=1.5,dz=1.4,dy=1.5] run tag @s add pk
+execute as @e[tag=mob,tag=pk] run damage @s 30 player_attack by @a[scores={rc=1..},tag=!pkcd,tag=pk1use,limit=1,sort=nearest]
 
 execute as @e[type=area_effect_cloud,name="pk1",tag=!pkmure] at @s run execute as @e[tag=mob,dx=2.1,dz=2.1,dy=1.4,tag=!pk,tag=!pktarget] run tag @s add pk1
-execute as @e[tag=mob,tag=pk1] run damage @s 3.5 player_attack by @a[scores={rc=1..},tag=!pkcd,tag=pk1use,limit=1,sort=nearest]
+execute as @e[tag=mob,tag=pk1] run damage @s 10 player_attack by @a[scores={rc=1..},tag=!pkcd,tag=pk1use,limit=1,sort=nearest]
 tag @e[tag=mob,tag=pk1] add pktarget
 
 # vecteur vitesse

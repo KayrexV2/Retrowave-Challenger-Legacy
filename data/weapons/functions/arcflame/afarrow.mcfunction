@@ -7,11 +7,11 @@ scoreboard players add @e[tag=aftarget] af 1
 # deco
 function weapons:arcflame/af_deco
 # stade de la cible
-execute as @a[scores={mana=..8},tag=affire] run execute as @e[tag=mob,scores={af=4}] run scoreboard players remove @e[tag=aftarget] af 1
-execute as @a[scores={mana=9..},tag=affire] run execute as @e[tag=mob,scores={af=4}] run function weapons:arcflame/afarrowhit
+execute as @a[scores={mana=..8},tag=affire] run execute as @e[tag=mob,scores={af=3}] run scoreboard players remove @e[tag=aftarget] af 1
+execute as @a[scores={mana=9..},tag=affire] run execute as @e[tag=mob,scores={af=3}] run function weapons:arcflame/afarrowhit
 
-scoreboard players set @e[tag=mob,scores={af=1..3},tag=!af_onfire,tag=aftarget] afkill 1
-execute as @e[tag=mob,scores={af=1..3,afkill=1}] run function weapons:arcflame/af_3hit
+scoreboard players set @e[tag=mob,scores={af=1..2},tag=!af_onfire,tag=aftarget] afkill 1
+execute as @e[tag=mob,scores={af=1..2,afkill=1}] run function weapons:arcflame/af_3hit
 
 # fin
 

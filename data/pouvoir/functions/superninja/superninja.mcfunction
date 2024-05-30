@@ -3,15 +3,15 @@ execute as @a[scores={sneak=5,superninjaCooldown=1}] at @s if entity @e[tag=mob,
 
 execute as @a[scores={sneak=5,superninjaCooldown=1}] if entity @e[tag=mob,distance=1..] run scoreboard players set @s superninjaCooldown 3
 execute as @a[scores={sneak=5,superninjaCooldown=3}] run schedule function pouvoir:superninja/cdsn1 23t
-execute as @a[scores={sneak=10,superninjaCooldown=3}] run effect give @s speed 1 1 true
+execute as @a[scores={sneak=10,superninjaCooldown=3}] run effect give @s speed 1 2 true
 
-execute as @a[scores={sneak=13,superninjaCooldown=3}] run effect give @s speed 1 2 true
+execute as @a[scores={sneak=13,superninjaCooldown=3}] run effect give @s speed 1 3 true
 execute as @a[scores={sneak=13,superninjaCooldown=3}] run scoreboard players set @s superninjaCooldown 4
 execute as @a[scores={sneak=13,superninjaCooldown=4}] run schedule function pouvoir:superninja/cdsn2 30t
 
 
-execute as @a[scores={sneak=16,superninjaCooldown=4}] run effect give @s speed 1 3 true
-execute as @a[scores={sneak=19,superninjaCooldown=4}] run effect give @s speed 1 4 true
+execute as @a[scores={sneak=16,superninjaCooldown=4}] run effect give @s speed 1 4 true
+execute as @a[scores={sneak=19,superninjaCooldown=4}] run effect give @s speed 1 5 true
 
 
 effect give @a[scores={sneak=21..,superninjaCooldown=4}] resistance 7 2 false

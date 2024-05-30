@@ -26,8 +26,8 @@ execute at @a[scores={superninjaCooldown=5}] run execute as @e[tag=SN,dx=7,dy=7,
 
 # prépa dgts
 
-execute at @a[scores={superninjaCooldown=5}] as @e[tag=SN,distance=..4] run damage @s 20 sonic_boom
-execute at @a[scores={superninjaCooldown=5}] as @e[tag=SN,distance=..7] run damage @s 10 sonic_boom
+execute at @a[scores={superninjaCooldown=5}] as @e[tag=SN,distance=..4] run damage @s 40 sonic_boom by @a[scores={superninjaCooldown=1..},limit=1]
+execute at @a[scores={superninjaCooldown=5}] as @e[tag=SN,distance=..7] run damage @s 20 sonic_boom by @a[scores={superninjaCooldown=1..},limit=1]
 
 # fin
 execute as @a[scores={sneak=23..25,superninjaCooldown=5}] at @s run scoreboard players set @s superninjaCooldown 2

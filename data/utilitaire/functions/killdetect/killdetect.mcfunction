@@ -15,7 +15,7 @@ kill @e[type=item,nbt={Item:{id:"minecraft:warped_button",Count:1b,tag:{display:
 execute as @a[nbt={SelectedItem:{id:"minecraft:warped_fungus_on_a_stick",tag:{pk1:1b}}},scores={kd=1..},tag=!aefire] run function utilitaire:killdetect/killdetect_pk1
 
 #dark vador
-execute as @a[nbt={SelectedItem:{id:"minecraft:ender_eye",tag:{DV:1b}}},scores={dvcd=1..,kd=1..},tag=!aefire] run function utilitaire:killdetect/killdetect_dv
+execute as @a[nbt={SelectedItem:{id:"minecraft:ender_eye",tag:{DV:1b}}},scores={dvcd=1..,kd=1..}] run function utilitaire:killdetect/killdetect_dv
 
 #autre utilitaire 
 #execute as @a[tag=!pkcd,tag=pk1use,tag=pk1use2] at @s run kill @e[type=minecraft:item_display,limit=1,sort=nearest,name="pk1aura",distance=0.8]

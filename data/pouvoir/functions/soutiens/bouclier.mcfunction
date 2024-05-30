@@ -8,10 +8,10 @@ tag @e[type=armor_stand,tag=stbalise_sol,tag=!antiondechoc] add antiondechoc
 
 
 # repousse
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=..80}] at @s run execute as @e[tag=mob,dx=4,dy=4,dz=4] run data modify entity @s Motion set value [0.1,0.0,0.1]
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=..80}] at @s run execute as @e[tag=mob,dx=-4,dy=4,dz=-4] run data modify entity @s Motion set value [-0.1,0.0,-0.1]
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=..80}] at @s run execute as @e[tag=mob,dx=-4,dy=4,dz=4] run data modify entity @s Motion set value [-0.1,0.0,0.1]
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=..80}] at @s run execute as @e[tag=mob,dx=4,dy=4,dz=-4] run data modify entity @s Motion set value [0.1,0.0,-0.1]
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=..80}] at @s run execute as @e[tag=mob,dx=4,dy=4,dz=4] run data modify entity @s Motion set value [0.2,0.0,0.2]
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=..80}] at @s run execute as @e[tag=mob,dx=-4,dy=4,dz=-4] run data modify entity @s Motion set value [-0.2,0.0,-0.2]
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=..80}] at @s run execute as @e[tag=mob,dx=-4,dy=4,dz=4] run data modify entity @s Motion set value [-0.2,0.0,0.2]
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=..80}] at @s run execute as @e[tag=mob,dx=4,dy=4,dz=-4] run data modify entity @s Motion set value [0.2,0.0,-0.2]
 
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=..80}] at @s run execute as @e[type=arrow,tag=!aftrack,tag=!aetrack,distance=4..6,tag=!sya,nbt=!{inGround:1b},tag=!hsarrow] at @s run particle dust 0.486 0.776 1 2 ~ ~ ~ 0.1 0.1 0.1 0.01 2 force
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=..80}] at @s run kill @e[type=arrow,tag=!aftrack,tag=!aetrack,distance=4..6,tag=!sya,nbt=!{inGround:1b},tag=!hsarrow]

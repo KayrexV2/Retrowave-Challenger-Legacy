@@ -1,4 +1,4 @@
-tag @s add af4
+tag @s add af3
 execute at @s run particle explosion ~ ~ ~ 0.1 0.1 0.1 1 2 force @a
 execute at @s run playsound entity.dragon_fireball.explode ambient @a ~ ~ ~ 1 1 1
 
@@ -15,16 +15,16 @@ scoreboard players set @e[type=bat,tag=afdeco] af 5
 function weapons:arcflame/af_deco
 
 
-execute at @e[scores={af=4},tag=mob] run execute as @e[tag=!af4,tag=mob,dx=4,dy=4,dz=4] run data modify entity @s Motion set value [0.6,0.6,0.6]
-execute at @e[scores={af=4},tag=mob] run execute as @e[tag=!af4,tag=mob,dx=-4,dy=4,dz=-4] run data modify entity @s Motion set value [-0.6,0.6,-0.6]
-execute at @e[scores={af=4},tag=mob] run execute as @e[tag=!af4,tag=mob,dx=-4,dy=4,dz=4] run data modify entity @s Motion set value [-0.6,0.6,0.6]
-execute at @e[scores={af=4},tag=mob] run execute as @e[tag=!af4,tag=mob,dx=4,dy=4,dz=-4] run data modify entity @s Motion set value [0.6,0.6,-0.6]
+execute at @e[scores={af=3},tag=mob] run execute as @e[tag=!af3,tag=mob,dx=4,dy=4,dz=4] run data modify entity @s Motion set value [0.6,0.6,0.6]
+execute at @e[scores={af=3},tag=mob] run execute as @e[tag=!af3,tag=mob,dx=-4,dy=4,dz=-4] run data modify entity @s Motion set value [-0.6,0.6,-0.6]
+execute at @e[scores={af=3},tag=mob] run execute as @e[tag=!af3,tag=mob,dx=-4,dy=4,dz=4] run data modify entity @s Motion set value [-0.6,0.6,0.6]
+execute at @e[scores={af=3},tag=mob] run execute as @e[tag=!af3,tag=mob,dx=4,dy=4,dz=-4] run data modify entity @s Motion set value [0.6,0.6,-0.6]
 
-tag @s remove af4
-execute at @e[scores={af=4},tag=mob] run execute as @e[tag=!af4,tag=mob,distance=..4] run damage @s 17.5 explosion by @a[tag=affire,limit=1]
-damage @s 20 explosion by @a[tag=affire,limit=1]
+tag @s remove af3
+execute at @e[scores={af=3},tag=mob] run execute as @e[tag=!af3,tag=mob,distance=..4] run damage @s 30 explosion by @a[tag=affire,limit=1]
+damage @s 50 explosion by @a[tag=affire,limit=1]
 
 scoreboard players remove @a[tag=affire] mana 9
-execute as @e[tag=mob,scores={af=1..4}] run tag @a[tag=affire,limit=1,sort=nearest] remove affire
+execute as @e[tag=mob,scores={af=1..3}] run tag @a[tag=affire,limit=1,sort=nearest] remove affire
 
 scoreboard players set @s af 0
