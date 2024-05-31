@@ -1,14 +1,17 @@
 # SN detect
-execute as @e[type=item,nbt={Item:{id:"minecraft:warped_button",Count:1b,tag:{display:{Name:'{"text":"SNtrack"}'}}}},tag=!aefire] run playsound minecraft:entity.experience_orb.pickup ambient @a[scores={superninjaCooldown=2..}] ~ ~ ~ 100 1
-execute as @e[type=item,nbt={Item:{id:"minecraft:warped_button",Count:1b,tag:{display:{Name:'{"text":"SNtrack"}'}}}},tag=!aefire] run scoreboard players add @a[scores={superninjaCooldown=2..}] Monstre_aneantie 1
-execute as @e[type=item,nbt={Item:{id:"minecraft:warped_button",Count:1b,tag:{display:{Name:'{"text":"SNtrack"}'}}}},tag=!aefire] run scoreboard players add @a[scores={superninjaCooldown=2..}] SNkill 1
-execute as @e[nbt={OnGround:1b},tag=SNair] run item replace entity @s weapon.offhand with air
+#execute as @e[type=item,nbt={Item:{id:"minecraft:warped_button",Count:1b,tag:{display:{Name:'{"text":"SNtrack"}'}}}},tag=!aefire] run playsound minecraft:entity.experience_orb.pickup ambient @a[scores={superninjaCooldown=2..}] ~ ~ ~ 100 1
+#execute as @e[type=item,nbt={Item:{id:"minecraft:warped_button",Count:1b,tag:{display:{Name:'{"text":"SNtrack"}'}}}},tag=!aefire] run scoreboard players add @a[scores={superninjaCooldown=2..}] Monstre_aneantie 1
+#execute as @e[type=item,nbt={Item:{id:"minecraft:warped_button",Count:1b,tag:{display:{Name:'{"text":"SNtrack"}'}}}},tag=!aefire] run scoreboard players add @a[scores={superninjaCooldown=2..}] SNkill 1
+#execute as @e[nbt={OnGround:1b},tag=SNair] run item replace entity @s weapon.offhand with air
+#
+#kill @e[type=item,nbt={Item:{id:"minecraft:warped_button",Count:1b,tag:{display:{Name:'{"text":"SNtrack"}'}}}}]
+execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={SelectedItem:{id:"minecraft:rabbit_foot",tag:{sn:1b}}}] at @s run playsound minecraft:entity.experience_orb.pickup ambient @s ~ ~ ~ 100 1
+execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={SelectedItem:{id:"minecraft:rabbit_foot",tag:{sn:1b}}}] run scoreboard players operation @s SNkill += @s kd
+execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={SelectedItem:{id:"minecraft:rabbit_foot",tag:{sn:1b}}}] run scoreboard players set @s kd 0
 
-kill @e[type=item,nbt={Item:{id:"minecraft:warped_button",Count:1b,tag:{display:{Name:'{"text":"SNtrack"}'}}}}]
-#playsound minecraft:entity.experience_orb.pickup ambient @a[tag=!pk1fire,scores={superninjaCooldown=2..,kd=1..},tag=!pk1use] ~ ~ ~ 100 1
-#execute as @a[tag=!pk1fire,scores={superninjaCooldown=2..,kd=1..},tag=!pk1use] run scoreboard players operation @s Monstre_aneantie += @s kd
-#execute as @a[tag=!pk1fire,scores={superninjaCooldown=2..,kd=1..},tag=!pk1use] run scoreboard players operation @s SNkill += @s kd
-#execute as @a[tag=!pk1fire,scores={superninjaCooldown=2..,kd=1..},tag=!pk1use] run scoreboard players set @s kd 0
+execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={Inventory:[{Slot:-106b,id:"minecraft:rabbit_foot",tag:{sn:1b}}]}] at @s run playsound minecraft:entity.experience_orb.pickup ambient @s ~ ~ ~ 100 1
+execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={Inventory:[{Slot:-106b,id:"minecraft:rabbit_foot",tag:{sn:1b}}]}] run scoreboard players operation @s SNkill += @s kd
+execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={Inventory:[{Slot:-106b,id:"minecraft:rabbit_foot",tag:{sn:1b}}]}] run scoreboard players set @s kd 0
 
 # killdetect
 #pk1
@@ -46,9 +49,9 @@ execute as @a[nbt={SelectedItem:{id:"minecraft:ender_eye",tag:{v21:1b}}},scores=
 execute as @a[nbt={SelectedItem:{id:"minecraft:warped_fungus_on_a_stick",tag:{sniper:1b}}},scores={kd=1..}] run function utilitaire:killdetect/killdetect_sniper
 
 #main vide detect 
-execute as @a[nbt={Inventory:[{Slot:-106b,id:"minecraft:air"}]},scores={kd=1..}] run function utilitaire:killdetect/killdetect_air
+#execute as @a[nbt={Inventory:[{Slot:-106b,id:"minecraft:air"}]},scores={kd=1..}] run function utilitaire:killdetect/killdetect_air
 
-execute as @a[nbt={SelectedItem:{id:"minecraft:air"}},scores={kd=1..}] run function utilitaire:killdetect/killdetect_air
+#execute as @a[nbt={SelectedItem:{id:"minecraft:air"}},scores={kd=1..}] run function utilitaire:killdetect/killdetect_air
 
 # autre
 

@@ -1,26 +1,13 @@
-execute as @a at @s run particle minecraft:flame ~1.0 ~ ~ 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~0.98 ~ ~0.31 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~0.92 ~ ~0.61 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~0.83 ~ ~0.83 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~0.61 ~ ~0.92 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~0.31 ~ ~0.98 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~0.0 ~ ~1.0 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~-0.31 ~ ~0.98 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~-0.61 ~ ~0.92 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~-0.83 ~ ~0.83 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~-0.92 ~ ~0.61 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~-0.98 ~ ~0.31 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~-1.0 ~ ~0.0 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~-0.98 ~ ~-0.31 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~-0.92 ~ ~-0.61 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~-0.83 ~ ~-0.83 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~-0.61 ~ ~-0.92 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~-0.31 ~ ~-0.98 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~0.0 ~ ~-1.0 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~0.31 ~ ~-0.98 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~0.61 ~ ~-0.92 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~0.83 ~ ~-0.83 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~0.92 ~ ~-0.61 0 0 0 0 1 force
-execute as @a at @s run particle minecraft:flame ~0.98 ~ ~-0.31 0 0 0 0 1 force
+# annimation dbt
+execute as @e[name="bouclier",type=item_display,tag=!dbtbeaubp,tag=!finbpbeau] run data merge entity @s {start_interpolation:-1,interpolation_duration:5,transformation:{translation:[0f,1f,0f],left_rotation:[0f,0f,0f,1f],scale:[6.7f,6.7f,6.7f],right_rotation:[0f,0f,0f,1f]}}
+tag @e[name="bouclier",type=item_display] add dbtbeaubp
 
+
+# kill fin
+kill @e[type=item_display,name="bouclier",tag=!finbpbeau,tag=!antikillfinbp,tag=killbpbeau]
+
+# annimation fin
+execute as @e[name="bouclier",type=item_display,tag=dbtbeaubp,tag=!finbpbeau,tag=!antikillfinbp] run data merge entity @s {start_interpolation:-1,interpolation_duration:5,transformation:{translation:[0f,1f,0f],left_rotation:[0f,0f,0f,1f],scale:[0.1f,0.1f,0.1f],right_rotation:[0f,0f,0f,1f]}}
+execute as @e[name="bouclier",type=item_display,tag=dbtbeaubp,tag=!finbpbeau,tag=!antikillfinbp] run tag @s add killbpbeau
+execute as @e[name="bouclier",type=item_display,tag=dbtbeaubp,tag=!finbpbeau,tag=!antikillfinbp,tag=killbpbeau] run schedule function pouvoir:soutiens/onde_de_choque_beau 5t
 

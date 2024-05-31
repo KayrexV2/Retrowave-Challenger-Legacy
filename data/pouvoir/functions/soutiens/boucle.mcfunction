@@ -16,6 +16,10 @@ execute as @e[type=armor_stand,tag=stbalise_sol] run kill @e[type=item_display,t
 # summon new skin
 execute as @e[type=item_display,name="stbalise_pied_ouvert"] run tag @e[type=armor_stand,tag=stbalise_sol] add stbaliseur_skin
 
+# arrow kill
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=..80}] at @s run execute as @e[type=arrow,tag=!arrowplayer,nbt=!{inGround:1b},distance=4..6] at @s run particle dust 0.486 0.776 1 2 ~ ~ ~ 0.1 0.1 0.1 0.01 2 force
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=..80}] at @s run kill @e[type=arrow,tag=!arrowplayer,nbt=!{inGround:1b},distance=4..6]
+
 # fin
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=20},tag=!antiondechoc] run function pouvoir:soutiens/onde_de_choque
 

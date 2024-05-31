@@ -1,9 +1,8 @@
 execute as @s[scores={st=1..}] run item replace entity @s weapon with air
 
 # neutralisé projectile et ia
-execute as @s[scores={st=1..}] at @s run execute as @e[type=arrow,tag=!aftrack,tag=!aetrack,distance=..7.5,tag=!sya,nbt=!{inGround:1b},tag=!hsarrow] run particle dust 0.486 0.776 1 2 ~ ~ ~ 0.1 0.1 0.1 0.01 2 force
-execute as @s[scores={st=1..}] at @s run kill @e[type=arrow,tag=!aftrack,tag=!aetrack,distance=..7.5,tag=!sya,nbt=!{inGround:1b},tag=!hsarrow]
-
+execute as @s[scores={st=1..}] at @s run execute as @e[type=arrow,tag=!arrowplayer,nbt=!{inGround:1b},distance=4..6] at @s run particle dust 0.486 0.776 1 2 ~ ~ ~ 0.1 0.1 0.1 0.01 2 force
+execute as @s[scores={st=1..}] at @s run kill @e[type=arrow,tag=!arrowplayer,nbt=!{inGround:1b},distance=4..6]
 execute as @s[scores={st=1..}] at @s run execute as @e[tag=mob,distance=..7.5] run tag @s add sttarget
 execute as @e[tag=mob,tag=sttarget] run data merge entity @s {NoAI:1b}
 

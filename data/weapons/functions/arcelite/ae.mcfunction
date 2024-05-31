@@ -3,6 +3,8 @@ tag @s remove pulloverae
 
 effect clear @s speed
 execute at @s run tag @e[type=arrow,sort=nearest,limit=1] add aetrack
+execute as @e[type=arrow,tag=aetrack] run tag @s add arrowplayer
+
 execute as @e[type=minecraft:arrow,tag=aetrack] run data modify entity @s NoGravity set value 1b
 
 scoreboard players set @e[type=arrow,tag=aetrack,sort=nearest,limit=1] ae 2

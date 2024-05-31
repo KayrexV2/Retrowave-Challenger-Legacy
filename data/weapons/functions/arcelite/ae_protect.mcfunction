@@ -1,5 +1,5 @@
 
-execute as @a[scores={ae=1..,mana=9..}] at @s run tag @e[type=arrow,distance=2..3,tag=!aetrack,nbt=!{inGround:1b},tag=!aftrack,tag=!sya,tag=!hsarrow] add killArrow
+execute as @a[scores={ae=1..,mana=9..}] at @s run tag @e[type=arrow,distance=2..3,tag=!arrowplayer,nbt=!{inGround:1b}] add killArrow
 
 
 
@@ -11,4 +11,4 @@ execute at @e[type=arrow,tag=killArrow,tag=!aetrack] run particle dust 0.008 0.8
 kill @e[type=arrow,tag=killArrow,tag=!aetrack]
  
 
-schedule function weapons:arcelite/ae_protect 1t
+#schedule function weapons:arcelite/ae_protect 1t
