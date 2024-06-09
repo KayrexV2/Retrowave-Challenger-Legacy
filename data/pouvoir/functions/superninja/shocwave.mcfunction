@@ -13,7 +13,7 @@ execute at @a[scores={superninjaCooldown=5}] positioned ^-2 ^-0.5 ^ run particle
 
 # prépa dgts
 execute at @a[scores={superninjaCooldown=5}] as @e[tag=mob,distance=..8] run tag @s add SN
-execute as @e[tag=SN] run item replace entity @s weapon.offhand with warped_button{display:{Name:'{"text":"SNtrack"}'}}
+#execute as @e[tag=SN] run item replace entity @s weapon.offhand with warped_button{display:{Name:'{"text":"SNtrack"}'}}
 
 schedule function pouvoir:superninja/tp 20t
 schedule function pouvoir:superninja/cdfin 10s

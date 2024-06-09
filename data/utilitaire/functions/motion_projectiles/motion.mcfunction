@@ -15,9 +15,9 @@ execute store result score @s motion_z2 run data get entity @s Pos[2] 1000
 #puis l'appliquer aux vecteur vitesse après avoir divisé le résultats de
 #l'opération par 5000 pour regagner la précision 
 
-execute store result entity @s Motion[0] double 0.015 run scoreboard players operation @s motion_x2 -= @s motion_x1 
-execute store result entity @s Motion[1] double 0.015 run scoreboard players operation @s motion_y2 -= @s motion_y1 
-execute store result entity @s Motion[2] double 0.015 run scoreboard players operation @s motion_z2 -= @s motion_z1 
+execute store result entity @s[type=arrow,tag=hsarrow] Motion[0] double 0.015 run scoreboard players operation @s motion_x2 -= @s motion_x1 
+execute store result entity @s[type=arrow,tag=hsarrow] Motion[1] double 0.015 run scoreboard players operation @s motion_y2 -= @s motion_y1 
+execute store result entity @s[type=arrow,tag=hsarrow] Motion[2] double 0.015 run scoreboard players operation @s motion_z2 -= @s motion_z1 
 
 # tag de fin
 tag @s add motionadd

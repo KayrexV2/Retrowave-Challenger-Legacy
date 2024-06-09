@@ -34,43 +34,45 @@ execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=..80}] at @s run exec
 # mana et buisson ardent
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=1}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run scoreboard players add @s mana 10
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=1}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run playsound block.beacon.power_select ambient @a ~ ~ ~ 0.3 1
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=1}] at @s run execute as @a[distance=..0.7] run damage @s 2 on_fire by @e[type=armor_stand,name="Coeur énergétique",limit=1]
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=1}] at @s run execute as @a[distance=..1] run damage @s 2 on_fire by @e[type=armor_stand,tag=stbalise_sol,limit=1]
 
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=10}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run scoreboard players add @s mana 10
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=10}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run playsound block.beacon.power_select ambient @a ~ ~ ~ 0.3 1
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=10}] at @s run execute as @a[distance=..0.7] run damage @s 2.5 on_fire by @e[type=armor_stand,name="Coeur énergétique",limit=1]
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=10}] at @s run execute as @a[distance=..1] run damage @s 2.5 on_fire by @e[type=armor_stand,tag=stbalise_sol,limit=1]
 
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=20}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run scoreboard players add @s mana 10
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=20}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run playsound block.beacon.power_select ambient @a ~ ~ ~ 0.3 1
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=20}] at @s run execute as @a[distance=..0.7] run damage @s 3 on_fire by @e[type=armor_stand,name="Coeur énergétique",limit=1]
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=20}] at @s run execute as @a[distance=..1] run damage @s 3 on_fire by @e[type=armor_stand,tag=stbalise_sol,limit=1]
 
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=30}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run scoreboard players add @s mana 10
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=30}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run playsound block.beacon.power_select ambient @a ~ ~ ~ 0.3 1
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=30}] at @s run execute as @a[distance=..0.7] run damage @s 3.5 on_fire by @e[type=armor_stand,name="Coeur énergétique",limit=1]
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=30}] at @s run execute as @a[distance=..1] run damage @s 3.5 on_fire by @e[type=armor_stand,tag=stbalise_sol,limit=1]
 
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=40}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run scoreboard players add @s mana 10
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=40}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run playsound block.beacon.power_select ambient @a ~ ~ ~ 0.3 1
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=40}] at @s run execute as @a[distance=..0.7] run damage @s 4 on_fire by @e[type=armor_stand,name="Coeur énergétique",limit=1]
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=40}] at @s run execute as @a[distance=..1] run damage @s 4 on_fire by @e[type=armor_stand,tag=stbalise_sol,limit=1]
 
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=50}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run scoreboard players add @s mana 10
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=50}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run playsound block.beacon.power_select ambient @a ~ ~ ~ 0.3 1
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=50}] at @s run execute as @a[distance=..0.7] run damage @s 4.5 on_fire by @e[type=armor_stand,name="Coeur énergétique",limit=1]
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=50}] at @s run execute as @a[distance=..1] run damage @s 4.5 on_fire by @e[type=armor_stand,tag=stbalise_sol,limit=1]
 
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=60}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run scoreboard players add @s mana 10
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=60}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run playsound block.beacon.power_select ambient @a ~ ~ ~ 0.3 1
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=60}] at @s run execute as @a[distance=..0.7] run damage @s 5 on_fire by @e[type=armor_stand,name="Coeur énergétique",limit=1]
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=60}] at @s run execute as @a[distance=..1] run damage @s 5 on_fire by @e[type=armor_stand,tag=stbalise_sol,limit=1]
 
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=70}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run scoreboard players add @s mana 10
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=70}] at @s run execute as @a[distance=..4.2,scores={mana=..64}] run playsound block.beacon.power_select ambient @a ~ ~ ~ 0.3 1
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=70}] at @s run execute as @a[distance=..0.7] run damage @s 5.5 on_fire by @e[type=armor_stand,name="Coeur énergétique",limit=1]
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=70}] at @s run execute as @a[distance=..1] run damage @s 5.5 on_fire by @e[type=armor_stand,tag=stbalise_sol,limit=1]
 
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=80}] at @s run execute as @a[distance=..0.7] run damage @s 6.5 on_fire by @e[type=armor_stand,name="Coeur énergétique",limit=1]
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=80}] at @s run execute as @a[distance=..1] run damage @s 6.5 on_fire by @e[type=armor_stand,tag=stbalise_sol,limit=1]
 
 # fin de vie bouclier
 
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81}] run kill @e[type=item_display,name="stbalise_bouclier_ouvert"]
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81}] run tag @e[name="bouclier",type=item_display,tag=antikillfinbp] remove antikillfinbp
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81},tag=!bpbeaukillstop] run schedule function pouvoir:soutiens/onde_de_choque_beau 1t
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81},tag=!bpbeaukillstop] at @s run playsound ambiant_sounds:ambiante.bp-finish ambient @a[distance=..10] ~ ~ ~ 10 1
+
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81}] run tag @s add bpbeaukillstop
 
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81}] at @s if block ~ ~1.5 ~ light run setblock ~ ~1.5 ~ air

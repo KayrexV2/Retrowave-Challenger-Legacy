@@ -6,6 +6,9 @@ scoreboard players add @e[type=armor_stand,tag=stbalise_sol,tag=!finboucle] st 1
 
 # pied summon
 execute as @e[type=armor_stand,tag=stbalise,nbt={OnGround:1b}] at @s run summon armor_stand ~ ~ ~ {CustomName:'{"text":"Coeur énergétique"}',Invisible:1b,Invulnerable:1b,Tags:["stbalise_sol","markerstbalise"]}
+#son déploiement
+execute as @e[type=armor_stand,tag=stbalise_sol,tag=!stop_sounds_starts1] at @s run playsound ambiant_sounds:ambiante.bp-start-1 ambient @a[distance=..10] ~ ~ ~ 10 1.5
+execute as @e[type=armor_stand,tag=stbalise_sol] run tag @s add stop_sounds_starts1
 
 #tuer les anciens skin
 execute as @e[type=armor_stand,tag=stbalise_sol] run kill @e[type=armor_stand,tag=stbalise]

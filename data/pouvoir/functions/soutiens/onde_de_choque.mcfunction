@@ -7,7 +7,9 @@ schedule clear pouvoir:soutiens/boucle
 execute as @e[type=armor_stand,tag=stbalise_sol] run kill @e[type=item_display,name="stbalise_pied_ouvert"]
 execute as @e[type=armor_stand,tag=stbalise_sol] at @s run summon item_display ~ ~0.28 ~ {CustomName:'{"text":"stbalise_bouclier_ouvert"}',item:{id:"minecraft:warped_fungus_on_a_stick",Count:1b,tag:{CustomModelData:10003}},display:"gui",transformation:{translation:[0f,0f,0f],left_rotation:[0f,0f,0f,1f],scale:[2.7f,2.7f,2.7f],right_rotation:[0f,0f,0f,1f]}}
 
-
+# son
+execute as @e[type=armor_stand,tag=stbalise_sol] at @s run playsound ambiant_sounds:ambiante.bp-start-2 ambient @a[distance=..10] ~ ~ ~ 10 1.7
+execute as @e[type=armor_stand,tag=stbalise_sol] at @s run playsound ambiant_sounds:ambiante.bp-marche ambient @a[distance=..10] ~ ~ ~ 10 1
 
 execute as @e[type=armor_stand,tag=stbalise_sol] at @s run summon item_display ~ ~0.52 ~ {CustomName:'{"text":"bouclier"}',item:{id:"minecraft:rabbit_foot",Count:1b,tag:{CustomModelData:10004}},display:"gui",transformation:{translation:[0f,1f,0f],left_rotation:[0f,0f,0f,1f],scale:[0.5f,0.5f,0.5f],right_rotation:[0f,0f,0f,1f]}}
 tag @e[name="bouclier",type=item_display] add antikillfinbp

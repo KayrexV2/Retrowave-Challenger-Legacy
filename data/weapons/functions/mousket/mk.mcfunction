@@ -1,7 +1,6 @@
 tag @s[scores={mana=10..}] add mkfire
 # recul et couts
 scoreboard players remove @s[scores={mana=10..}] mana 10
-tp @s[tag=mkfire] ~ ~ ~ ~ ~-12
 
 
 scoreboard players set @s[tag=mkfire] rc 1
@@ -46,7 +45,7 @@ execute as @s[tag=mkfire,tag=!mkkak] unless predicate utilitaire:sneak at @s anc
 execute as @s[tag=mkfire,tag=!mkkak] unless predicate utilitaire:sneak at @s anchored eyes positioned ^-0.4 ^-0.3 ^0.8 run function weapons:mousket/noskop/mkraynoskop5
 execute as @s[tag=mkfire,tag=!mkkak] unless predicate utilitaire:sneak at @s anchored eyes positioned ^-0.4 ^-0.3 ^0.8 run function weapons:mousket/noskop/mkraynoskop6
 
-
+tp @s[tag=mkfire] ~ ~ ~ ~ ~-12
 tag @s remove mkkak
 
 scoreboard players set @s[tag=mkfire] ramdom 0
