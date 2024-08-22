@@ -68,8 +68,8 @@ execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=80}] at @s run execut
 
 # fin de vie bouclier
 
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81}] run kill @e[type=item_display,name="stbalise_bouclier_ouvert"]
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81}] run tag @e[name="bouclier",type=item_display,tag=antikillfinbp] remove antikillfinbp
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81}] run kill @e[type=item_display,tag=stbalise_bouclier_ouvert]
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81}] run tag @e[type=item_display,tag=antikillfinbp,tag=bouclier_it] remove antikillfinbp
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81},tag=!bpbeaukillstop] run schedule function pouvoir:soutiens/onde_de_choque_beau 1t
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81},tag=!bpbeaukillstop] at @s run playsound ambiant_sounds:ambiante.bp-finish ambient @a[distance=..10] ~ ~ ~ 10 1
 
@@ -77,8 +77,8 @@ execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81}] run tag @s add b
 
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81}] at @s if block ~ ~1.5 ~ light run setblock ~ ~1.5 ~ air
 
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81},tag=!finbouclier] at @s run summon item_display ~ ~0.28 ~ {CustomName:'{"text":"stbalise_pied_ouvert"}',item:{id:"minecraft:warped_fungus_on_a_stick",Count:1b,tag:{CustomModelData:10002}},display:"gui",transformation:{translation:[0f,0f,0f],left_rotation:[0f,0f,0f,1f],scale:[2.7f,2.7f,2.7f],right_rotation:[0f,0f,0f,1f]}}
-execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81},tag=!finbouclier] at @s run summon minecraft:interaction ~ ~ ~ {CustomName:'{"text":"BP"}',width:0.6f,Height:1.5f,CustomNameVisible:0b}
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81},tag=!finbouclier] at @s run summon item_display ~ ~0.28 ~ {Tags:[stbalise_pied_ouvert],item:{id:"minecraft:warped_fungus_on_a_stick",count:1b,components:{"minecraft:custom_model_data":10002,}},item_display:"gui",transformation:{translation:[0f,0f,0f],left_rotation:[0f,0f,0f,1f],scale:[1.2f,1.2f,1.2f],right_rotation:[0f,0f,0f,1f]}}
+execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81},tag=!finbouclier] at @s run summon minecraft:interaction ~ ~ ~ {Tags:[BP],width:0.6f,height:1.5f,CustomNameVisible:0b}
 
 # repousse fin de bouclier
 
@@ -93,16 +93,16 @@ execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81},tag=!finbouclier]
 # dernière action bouclier
 execute as @e[type=armor_stand,tag=stbalise_sol,scores={st=81},tag=!finbouclier] run tag @s add finbouclier
 
-execute as @e[type=minecraft:interaction,name="BP",limit=1] on target run tag @a[scores={st=1..}] add finBP
-data remove entity @e[type=minecraft:interaction,limit=1,name="BP"] interaction
+execute as @e[type=minecraft:interaction,tag=BP,limit=1] on target run tag @a[scores={st=1..}] add finBP
+data remove entity @e[type=minecraft:interaction,limit=1,tag=BP] interaction
 
 
 
 # fin de pouvoir
-execute as @a[tag=finBP] run kill @e[name="BP"]
-execute as @a[tag=finBP] run kill @e[name="stbalise_pied_ouvert"]
-execute as @a[tag=finBP] run kill @e[tag=stbalise_sol]
-execute as @a[tag=finBP] run give @s minecraft:warped_fungus_on_a_stick{st:1b,CustomModelData:10001}
+execute as @a[tag=finBP] run kill @e[type=interaction,tag=BP]
+execute as @a[tag=finBP] run kill @e[type=item_display,tag=stbalise_pied_ouvert]
+execute as @a[tag=finBP] run kill @e[type=armor_stand,tag=stbalise_sol]
+execute as @a[tag=finBP] run give @s minecraft:warped_fungus_on_a_stick[ minecraft:custom_data={st:1b},minecraft:custom_model_data=10001]
 execute as @a[tag=finBP] run tag @s remove inBP
 
 execute as @a[tag=finBP] run tag @s remove finBP

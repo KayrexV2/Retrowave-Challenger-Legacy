@@ -17,7 +17,7 @@ execute as @e[tag=mob,tag=mktarget1] run scoreboard players set @a[scores={rc=1.
 execute as @e[tag=mob,tag=mktarget1] run kill @e[type=area_effect_cloud,name="mkray"]
 
 execute as @a[tag=mkfire,scores={rc=1..}] at @s run execute as @e[tag=mob,tag=mktarget1,limit=3,distance=..1.75] run tag @a[tag=mkfire,scores={rc=1..}] add mkkak
-execute as @a[tag=mkfire,scores={rc=1..}] at @s run execute as @e[tag=mob,tag=mktarget1,limit=3,distance=..1.75] run damage @s 21 utilitaire:bypass by @a[scores={rc=1..},tag=mkfire,limit=1,sort=nearest]
+execute as @a[tag=mkfire,scores={rc=1..}] at @s run execute as @e[tag=mob,tag=mktarget1,limit=3,distance=..1.75] run damage @s 2.5 utilitaire:bypass by @a[scores={rc=1..},tag=mkfire,limit=1,sort=nearest]
 
 execute as @e[tag=mob,tag=mktarget1] run damage @s 3.5 player_attack by @a[scores={rc=1..},tag=mkfire,limit=1,sort=nearest]
 tag @e[tag=mktarget1] remove mktarget1

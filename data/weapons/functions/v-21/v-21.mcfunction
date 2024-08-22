@@ -3,7 +3,9 @@ tag @s[scores={mana=1..}] add v21fire
 scoreboard players set @s[scores={mana=1..}] ramdom 0
 kill @e[type=area_effect_cloud,name="v21ray"]
 
-execute as @s[scores={mana=1..}] at @s run playsound minecraft:block.beacon.deactivate ambient Kayrex1 ~ ~ ~ 0.5 2
+execute as @s[scores={mana=1..}] at @s run playsound minecraft:block.beacon.deactivate ambient @a[distance=..10] ~ ~ ~ 0.3 2
+#execute as @s[scores={mana=1..}] at @s run playsound minecraft:item.crossbow.shoot ambient @a[distance=..10] ~ ~ ~ 0.5 0.1
+
 
 #ramdom
 execute as @s[scores={mana=1..}] run function utilitaire:ramdomizeur3d/r6

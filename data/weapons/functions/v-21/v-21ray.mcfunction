@@ -1,7 +1,7 @@
 # set up
 scoreboard players add @a[scores={rc=1..},tag=v21fire] rc 1
 
-execute as @a[scores={rc=1..},tag=v21fire] positioned ^ ^ ^ run particle minecraft:dust 0.616 0.851 0.996 1 ~ ~ ~ 0 0 0 0.01 1
+execute as @a[scores={rc=1..},tag=v21fire] positioned ^ ^ ^ run particle minecraft:dust 0.616 0.851 0.996 1 ~ ~ ~ 0 0 0 0.1 1
 
 # mise en place et vérif dgts
 
@@ -20,13 +20,13 @@ execute as @e[type=area_effect_cloud,name="v21ray"] at @s run execute as @e[tag=
 
 
 # fin et boucle
-execute if score @a[scores={rc=1..,ramdom=1},limit=1,tag=v21fire] rc matches 1..10 positioned ^0.07 ^-0.02 ^0.5 run function weapons:v-21/v-21ray
-execute if score @a[scores={rc=1..,ramdom=2},limit=1,tag=v21fire] rc matches 1..10 positioned ^-0.02 ^0.03 ^0.5 run function weapons:v-21/v-21ray
-execute if score @a[scores={rc=1..,ramdom=3},limit=1,tag=v21fire] rc matches 1..10 positioned ^0.06 ^0.05 ^0.5 run function weapons:v-21/v-21ray
-execute if score @a[scores={rc=1..,ramdom=4},limit=1,tag=v21fire] rc matches 1..10 positioned ^-0.07 ^0.05 ^0.5 run function weapons:v-21/v-21ray
-execute if score @a[scores={rc=1..,ramdom=5},limit=1,tag=v21fire] rc matches 1..10 positioned ^0.03 ^-0.025 ^0.5 run function weapons:v-21/v-21ray
-execute if score @a[scores={rc=1..,ramdom=6},limit=1,tag=v21fire] rc matches 1..10 positioned ^0.06 ^-0.06 ^0.5 run function weapons:v-21/v-21ray
+execute if score @a[scores={rc=1..,ramdom=1},limit=1,tag=v21fire] rc matches 1..30 positioned ^0.06 ^-0.01 ^0.5 run function weapons:v-21/v-21ray
+execute if score @a[scores={rc=1..,ramdom=2},limit=1,tag=v21fire] rc matches 1..30 positioned ^-0.02 ^0.02 ^0.5 run function weapons:v-21/v-21ray
+execute if score @a[scores={rc=1..,ramdom=3},limit=1,tag=v21fire] rc matches 1..30 positioned ^0.05 ^0.04 ^0.5 run function weapons:v-21/v-21ray
+execute if score @a[scores={rc=1..,ramdom=4},limit=1,tag=v21fire] rc matches 1..30 positioned ^-0.06 ^0.04 ^0.5 run function weapons:v-21/v-21ray
+execute if score @a[scores={rc=1..,ramdom=5},limit=1,tag=v21fire] rc matches 1..30 positioned ^0.02 ^-0.015 ^0.5 run function weapons:v-21/v-21ray
+execute if score @a[scores={rc=1..,ramdom=6},limit=1,tag=v21fire] rc matches 1..30 positioned ^0.05 ^-0.05 ^0.5 run function weapons:v-21/v-21ray
 
-execute as @a[scores={rc=15..},limit=1,tag=v21fire] at @s run kill @e[distance=..10,type=area_effect_cloud,name="v21ray"]
+execute as @a[scores={rc=30..},limit=1,tag=v21fire] at @s run kill @e[distance=..10,type=area_effect_cloud,name="v21ray"]
 
-scoreboard players set @a[scores={rc=15..},tag=v21fire] rc 0
+scoreboard players set @a[scores={rc=30..},tag=v21fire] rc 0

@@ -1,7 +1,7 @@
 execute as @s[scores={mana=..63}] at @s run playsound minecraft:block.glass.break ambient @a ~ ~ ~ 5 1
 execute as @s[scores={mana=..63}] at @s run playsound minecraft:block.amethyst_cluster.break ambient @a ~ ~ ~ 10 0.001
 execute as @s[scores={mana=..63}] at @s run playsound minecraft:block.amethyst_block.resonate ambient @a ~ ~ ~ 10 0.001
-execute as @a[scores={mana=..63}] run item replace entity @s weapon.mainhand with minecraft:air
+execute as @s[scores={mana=..63}] run item replace entity @s weapon.mainhand with minecraft:air
 
 # particules
 execute as @s[scores={mana=..63}] run particle minecraft:dust 0.65 0.65 1.0 1 ^-0.5 ^1.2 ^0.5 0.1 0.1 0.1 0.001 30

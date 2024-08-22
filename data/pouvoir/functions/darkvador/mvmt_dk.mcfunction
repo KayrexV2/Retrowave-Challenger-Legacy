@@ -1,19 +1,19 @@
 scoreboard players add @s[scores={dvcd=1..,DVuse=0..79}] DVuse 1
 # skin item
-execute as @s[scores={dvcd=1..,DVuse=1},nbt={SelectedItem:{id:"minecraft:ender_eye",tag:{CustomModelData:1001}}}] run item replace entity @s weapon.mainhand with ender_eye{DV:1b,CustomModelData:1002}
-execute as @s[scores={dvcd=1..,DVuse=1},nbt={Inventory:[{Slot:-106b,id:"minecraft:ender_eye",tag:{CustomModelData:1001}}]}] run item replace entity @s weapon.offhand with ender_eye{DV:1b,CustomModelData:1002}
+execute as @s[scores={dvcd=1..,DVuse=1},nbt={SelectedItem:{id:"minecraft:ender_eye",components:{"minecraft:custom_model_data":1001}}}] run item replace entity @s weapon.mainhand with ender_eye[minecraft:custom_data={DV:1b},minecraft:custom_model_data=1002]
+execute as @s[scores={dvcd=1..,DVuse=1},nbt={Inventory:[{Slot:-106b,id:"minecraft:ender_eye",components:{"minecraft:custom_model_data":1001}}]}] run item replace entity @s weapon.offhand with ender_eye[minecraft:custom_data={DV:1b},minecraft:custom_model_data=1002]
 
 # tag
-execute at @s[scores={dvcd=1..5}] run summon area_effect_cloud ^ ^ ^5.5 {Duration:1,CustomName:'{"text":"dv1"}'}
-execute at @s[scores={dvcd=1..5}] run tp @s ^ ^ ^ facing entity @e[name="dv1",type=area_effect_cloud,limit=1] feet
+execute at @s[scores={dvcd=1..5}] run summon area_effect_cloud ^ ^ ^5.5 {Duration:1,Tags:[dv1]}
+execute at @s[scores={dvcd=1..5}] run tp @s ^ ^ ^ facing entity @e[tag=dv1,type=area_effect_cloud,limit=1] feet
 
 # vecteur vitesse
 
-execute at @e[type=area_effect_cloud,name="dv1"] run execute as @e[limit=30, tag=mob,dx=5.5,dy=-5.5,dz=5.5] at @s run data modify entity @s Motion set value [-0.03,0.03,-0.03]
-execute at @e[type=area_effect_cloud,name="dv1"] run execute as @e[limit=30, tag=mob,dx=-5.5,dy=-5.5,dz=-5.5] at @s run data modify entity @s Motion set value [0.03,0.03,0.03]
-execute at @e[type=area_effect_cloud,name="dv1"] run execute as @e[limit=30, tag=mob,dx=-5.5,dy=-5.5,dz=5.5] at @s run data modify entity @s Motion set value [0.03,0.03,-0.03]
-execute at @e[type=area_effect_cloud,name="dv1"] run execute as @e[limit=30, tag=mob,dx=5.5,dy=-5.5,dz=-5.5] at @s run data modify entity @s Motion set value [-0.03,0.03,0.03]
-#execute at @e[type=area_effect_cloud,name="dv1"] run execute as @e[distance=..09, tag=mob] at @s run tp @s ~ ~ ~
+execute at @e[type=area_effect_cloud,tag=dv1] run execute as @e[tag=mob, limit=30, dx=5.5,dy=-5.5,dz=5.5] at @s run data modify entity @s Motion set value [-0.03,0.03,-0.03]
+execute at @e[type=area_effect_cloud,tag=dv1] run execute as @e[tag=mob, limit=30, dx=-5.5,dy=-5.5,dz=-5.5] at @s run data modify entity @s Motion set value [0.03,0.03,0.03]
+execute at @e[type=area_effect_cloud,tag=dv1] run execute as @e[tag=mob, limit=30, dx=-5.5,dy=-5.5,dz=5.5] at @s run data modify entity @s Motion set value [0.03,0.03,-0.03]
+execute at @e[type=area_effect_cloud,tag=dv1] run execute as @e[tag=mob, limit=30, dx=5.5,dy=-5.5,dz=-5.5] at @s run data modify entity @s Motion set value [-0.03,0.03,0.03]
+#execute at @e[type=area_effect_cloud,tag=dv1] run execute as @e[distance=..09, tag=mob] at @s run tp @s ~ ~ ~
 
 
 # dgts mob
@@ -41,8 +41,8 @@ execute if entity @s[tag=DVutilisation,scores={DVuse=79,dvcd=5}] run function po
 execute if entity @s[tag=DVutilisation,scores={DVuse=79,dvcd=5}] run scoreboard players set @s dvcd 6
 
 # skin item
-execute as @s[scores={dvcd=1..,DVuse=79},nbt={SelectedItem:{id:"minecraft:ender_eye",tag:{CustomModelData:1002}}}] run item replace entity @s weapon.mainhand with ender_eye{DV:1b,CustomModelData:1001}
-execute as @s[scores={dvcd=1..,DVuse=79},nbt={Inventory:[{Slot:-106b,id:"minecraft:ender_eye",tag:{CustomModelData:1002}}]}] run item replace entity @s weapon.offhand with ender_eye{DV:1b,CustomModelData:1001}
+execute as @s[scores={dvcd=1..,DVuse=79},nbt={SelectedItem:{id:"minecraft:ender_eye",components:{"minecraft:custom_model_data":1002}}}] run item replace entity @s weapon.mainhand with ender_eye[minecraft:custom_data={DV:1b},minecraft:custom_model_data=1001]
+execute as @s[scores={dvcd=1..,DVuse=79},nbt={Inventory:[{Slot:-106b,id:"minecraft:ender_eye",components:{"minecraft:custom_model_data":1002}}]}] run item replace entity @s weapon.offhand with ender_eye[minecraft:custom_data={DV:1b},minecraft:custom_model_data=1001]
 
 # fin
  
