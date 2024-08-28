@@ -65,7 +65,7 @@ execute as @a[nbt={SelectedItem:{id:"minecraft:warped_fungus_on_a_stick",compone
 execute as @a[nbt={SelectedItem:{id:"minecraft:ender_eye",components:{"minecraft:custom_data":{v21:1b}}}},tag=!bkdback,tag=!bkddeant] if predicate utilitaire:sneak run attribute @s minecraft:generic.movement_speed base set 0.060
 execute as @a[nbt={SelectedItem:{id:"minecraft:ender_eye",components:{"minecraft:custom_data":{v21:1b}}}}] if predicate utilitaire:sneak run item replace entity @s weapon with ender_eye[custom_data={v21:1b},custom_model_data=2002]
 execute as @a[nbt={SelectedItem:{id:"minecraft:ender_eye",components:{"minecraft:custom_data":{v21:1b}}}},tag=!bkdback,tag=!bkddeant] unless predicate utilitaire:sneak run attribute @s minecraft:generic.movement_speed base set 0.1
-execute as @a[nbt={SelectedItem:{id:"minecraft:ender_eye",components:{"minecraft:custom_data":{v21:1b},"minecraft:custom_model_data":2002}}}] unless predicate utilitaire:sneak run item replace entity @s weapon with ender_eye[custom_data={v21:1b},custom_model_data=2002]
+execute as @a[nbt={SelectedItem:{id:"minecraft:ender_eye",components:{"minecraft:custom_data":{v21:1b},"minecraft:custom_model_data":2002}}}] unless predicate utilitaire:sneak run item replace entity @s weapon with ender_eye[custom_data={v21:1b},custom_model_data=2001]
 
 # sneak ralentissement mk1
 execute as @a[nbt={SelectedItem:{id:"minecraft:warped_fungus_on_a_stick",components:{"minecraft:custom_data":{mk:1b}}}},tag=!bkdback,tag=!bkddeant] if predicate utilitaire:sneak run attribute @s minecraft:generic.movement_speed base set 0.060
