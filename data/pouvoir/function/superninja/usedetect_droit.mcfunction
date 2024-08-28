@@ -1,3 +1,3 @@
 
-execute as @a[nbt={Inventory:[{Slot:-106b,id:"minecraft:rabbit_foot",tag:{sn:1b}}]},scores={superninjaCooldown=1..},nbt=!{SelectedItem:{id:"minecraft:rabbit_foot",tag:{sn:1b}}}] run function pouvoir:superninja/superninja
-execute as @a[nbt={SelectedItem:{id:"minecraft:rabbit_foot",tag:{sn:1b}}},scores={superninjaCooldown=1..},nbt=!{Inventory:[{Slot:-106b,id:"minecraft:rabbit_foot",tag:{sn:1b}}]}] run function pouvoir:superninja/superninja
+execute as @a[nbt={Inventory:[{Slot:-106b,id:"minecraft:rabbit_foot",components:{"minecraft:custom_data":{sn:1b}}}]},scores={superninjaCooldown=1..},nbt=!{SelectedItem:{id:"minecraft:rabbit_foot", components:{"minecraft:custom_data":{sn:1b}}}}] run function pouvoir:superninja/superninja
+execute as @a[nbt={SelectedItem:{id:"minecraft:rabbit_foot",components:{"minecraft:custom_data":{sn:1b}}}},scores={superninjaCooldown=1..},nbt=!{Inventory:[{Slot:-106b,id:"minecraft:rabbit_foot", components:{"minecraft:custom_data":{sn:1b}}}]}] run function pouvoir:superninja/superninja

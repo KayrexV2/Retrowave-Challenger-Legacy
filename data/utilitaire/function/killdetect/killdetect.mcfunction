@@ -1,17 +1,17 @@
 # SN detect
-#execute as @e[type=item,nbt={Item:{id:"minecraft:warped_button",Count:1b, tag:{display:{Name:'{"text":"SNtrack"}'}}}},tag=!aefire] run playsound minecraft:entity.experience_orb.pickup ambient @a[scores={superninjaCooldown=2..}] ~ ~ ~ 100 1
-#execute as @e[type=item,nbt={Item:{id:"minecraft:warped_button",Count:1b, tag:{display:{Name:'{"text":"SNtrack"}'}}}},tag=!aefire] run scoreboard players add @a[scores={superninjaCooldown=2..}] Monstre_aneantie 1
-#execute as @e[type=item,nbt={Item:{id:"minecraft:warped_button",Count:1b, tag:{display:{Name:'{"text":"SNtrack"}'}}}},tag=!aefire] run scoreboard players add @a[scores={superninjaCooldown=2..}] SNkill 1
-#execute as @e[nbt={OnGround:1b},tag=SNair] run item replace entity @s weapon.offhand with air
-#
-#kill @e[type=item,nbt={Item:{id:"minecraft:warped_button",Count:1b, tag:{display:{Name:'{"text":"SNtrack"}'}}}}]
-execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={SelectedItem:{id:"minecraft:rabbit_foot", components:{"minecraft:custom_data":{sn:1b}}}}] at @s run playsound minecraft:entity.experience_orb.pickup ambient @s ~ ~ ~ 100 1
-execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={SelectedItem:{id:"minecraft:rabbit_foot", components:{"minecraft:custom_data":{sn:1b}}}}] run scoreboard players operation @s SNkill += @s kd
-execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={SelectedItem:{id:"minecraft:rabbit_foot", components:{"minecraft:custom_data":{sn:1b}}}}] run scoreboard players set @s kd 0
 
-execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={Inventory:[{Slot:-106b,id:"minecraft:rabbit_foot",components:{"minecraft:custom_data":{sn:1b}}}]}] at @s run playsound minecraft:entity.experience_orb.pickup ambient @s ~ ~ ~ 100 1
-execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={Inventory:[{Slot:-106b,id:"minecraft:rabbit_foot",components:{"minecraft:custom_data":{sn:1b}}}]}] run scoreboard players operation @s SNkill += @s kd
-execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={Inventory:[{Slot:-106b,id:"minecraft:rabbit_foot",components:{"minecraft:custom_data":{sn:1b}}}]}] run scoreboard players set @s kd 0
+execute as @e[type=item,nbt={Item:{id:"minecraft:warped_button", components:{"minecraft:custom_data":{killsndetect:1b}}}},tag=!aefire] run function utilitaire:killdetect/killdetect_sn
+
+
+#execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={SelectedItem:{id:"minecraft:rabbit_foot", components:{"minecraft:custom_data":{sn:1b}}}}] at @s run playsound minecraft:entity.experience_orb.pickup ambient @s ~ ~ ~ 100 1
+#execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={SelectedItem:{id:"minecraft:rabbit_foot", components:{"minecraft:custom_data":{sn:1b}}}}] run scoreboard players operation @s SNkill += @s kd
+#execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={SelectedItem:{id:"minecraft:rabbit_foot", components:{"minecraft:custom_data":{sn:1b}}}}] run scoreboard players set @s kd 0
+#
+#execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={Inventory:[{Slot:-106b,id:"minecraft:rabbit_foot",components:{"minecraft:custom_data":{sn:1b}}}]}] at @s run playsound minecraft:entity.experience_orb.pickup ambient @s ~ ~ ~ 100 1
+#execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={Inventory:[{Slot:-106b,id:"minecraft:rabbit_foot",components:{"minecraft:custom_data":{sn:1b}}}]}] run scoreboard players operation @s SNkill += @s kd
+#execute as @a[scores={superninjaCooldown=2..5,kd=1..},nbt={Inventory:[{Slot:-106b,id:"minecraft:rabbit_foot",components:{"minecraft:custom_data":{sn:1b}}}]}] run scoreboard players set @s kd 0
+
+
 
 # killdetect
 #pk1
@@ -19,10 +19,6 @@ execute as @a[nbt={SelectedItem:{id:"minecraft:warped_fungus_on_a_stick",compone
 
 #dark vador
 execute as @a[nbt={SelectedItem:{id:"minecraft:ender_eye",components:{"minecraft:custom_data":{DV:1b}}}},scores={dvcd=1..,kd=1..}] run function utilitaire:killdetect/killdetect_dv
-
-#autre utilitaire 
-#execute as @a[tag=!pkcd,tag=pk1use,tag=pk1use2] at @s run kill @e[type=minecraft:item_display,limit=1,sort=nearest,name="pk1aura",distance=0.8]
-#execute as @a[tag=!pkcd,tag=pk1use,tag=!pk1use2] at @s run kill @e[type=minecraft:item_display,limit=1,sort=nearest,name="pk1aura2",distance=0.8]
 
 #ae detect
 execute as @a[nbt={SelectedItem:{id:"minecraft:bow",components:{"minecraft:custom_data":{ae:1b}}}},scores={kd=1..}] run function utilitaire:killdetect/killdetect_ae

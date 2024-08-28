@@ -11,12 +11,11 @@ execute as @a[scores={sneak=13,superninjaCooldown=3}] run effect give @s speed 1
 execute as @a[scores={sneak=13,superninjaCooldown=3}] run scoreboard players set @s superninjaCooldown 4
 execute as @a[scores={sneak=13,superninjaCooldown=4}] run schedule function pouvoir:superninja/cdsn2 30t
 
+effect give @a[scores={sneak=14..,superninjaCooldown=4}] resistance 7 2 false
 
 execute as @a[scores={sneak=16,superninjaCooldown=4}] run effect give @s speed 1 4 true
 execute as @a[scores={sneak=19,superninjaCooldown=4}] run effect give @s speed 1 5 true
 
-
-effect give @a[scores={sneak=21..,superninjaCooldown=4}] resistance 7 2 false
 
 
 effect clear @a[scores={sneak=23..,superninjaCooldown=4}] speed
