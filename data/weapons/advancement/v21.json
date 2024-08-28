@@ -4,10 +4,12 @@
       "trigger": "minecraft:using_item",
       "conditions": {
         "item": {
-          "item": [
+          "items": [
             "minecraft:ender_eye"
           ],
-          "nbt": "{v21:1b}"
+          "components":{
+            "minecraft:custom_data":  "{v21:1b}"
+          }
         }
       }
     }

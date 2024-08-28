@@ -19,7 +19,9 @@
               "predicate": {
                 "equipment": {
                   "mainhand": {
-                    "nbt": "{mk:1b}"
+                    "components":{
+                      "minecraft:custom_data":  "{mk:1b}"
+                    }
                   }
                 }
               }

@@ -19,7 +19,9 @@
               "predicate": {
                 "equipment": {
                   "offhand": {
-                    "nbt": "{af:1b}"
+                    "components":{
+                      "minecraft:custom_data":  "{af:1b}"
+                    }
                   }
                 }
               }

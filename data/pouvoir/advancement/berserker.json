@@ -4,8 +4,10 @@
       "trigger": "minecraft:consume_item",
       "conditions": {
         "item": {
-          "item": "minecraft:potion",
-          "nbt": "{bk:1b}"
+          "items": "minecraft:potion",
+          "components":{
+            "minecraft:custom_data":  "{bk:1b}"
+          }
         }
       }
     }

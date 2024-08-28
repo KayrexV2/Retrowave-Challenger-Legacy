@@ -9,7 +9,9 @@
             "equipment": {
               "mainhand": {
                 "items": ["minecraft:diamond_axe"],
-                "nbt": "{mg:1b}"
+                "components":{
+                  "minecraft:custom_data":  "{mg:1b}"
+                }
               }
             }
           }

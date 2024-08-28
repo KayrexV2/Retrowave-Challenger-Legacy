@@ -19,7 +19,9 @@
               "predicate": {
                 "equipment": {
                   "mainhand": {
-                    "nbt": "{ce_niv1:1b}"
+                    "components":{
+                      "minecraft:custom_data":  "{ce_niv1:1b}"
+                    }
                   }
                 }
               }

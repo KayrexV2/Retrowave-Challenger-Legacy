@@ -7,11 +7,14 @@
          "items": [
             "minecraft:bow"
           ],
-          "nbt": "{ae:1b}"}
+          "components": {
+            "minecraft:custom_data": "{ae:1b}"
+          }
       }
     }
+  }
   },
   "rewards": {
-    "function": "weapons:arcelite/ae_speed"
+    "function": "pouvoir:berserker/ulti"
   }
 }

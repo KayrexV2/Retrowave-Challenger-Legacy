@@ -4,7 +4,9 @@
           "trigger": "minecraft:shot_crossbow",
           "conditions": {
               "item": {
-                  "nbt": "{autopercuteur:1b}"
+                  "components":{
+                    "minecraft:custom_data":  "{autopercuteur:1b}"
+                  }
               }
           }
       }
