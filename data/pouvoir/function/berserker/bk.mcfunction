@@ -12,7 +12,7 @@ execute as @a[tag=!bkcd,tag=bkuse, nbt={OnGround:1b}] at @s run summon marker ~ 
 
 
 # orientation detect
-execute as @a store result score @s y_rotation run data get entity @s Rotation[0]
+execute as @a[tag=bkuse] store result score @s y_rotation run data get entity @s Rotation[0]
 
 execute as @a[tag=!bkcd,tag=bkuse,tag=!1bkd, y_rotation=-179.9..-90] run tag @s add 1bkd
 execute as @a[tag=!bkcd,tag=bkuse, y_rotation=-179.9..-90] run tag @s remove 2bkd

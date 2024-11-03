@@ -1,6 +1,6 @@
-tag @s[scores={mana=6..}] add mkfire
+tag @s[scores={mana=12..}] add mkfire
 # recul et couts
-scoreboard players remove @s[scores={mana=6..}] mana 6
+scoreboard players remove @s[scores={mana=12..}] mana 12
 
 
 scoreboard players set @s[tag=mkfire] rc 1

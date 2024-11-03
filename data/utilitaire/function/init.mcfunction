@@ -24,10 +24,14 @@ scoreboard objectives add stat-kill-player2 dummy
 scoreboard objectives add stat-kill-player3 dummy
 scoreboard objectives add stat-kill-player4 dummy
 
-team add player1 "player1"
-team add player2 "player2" 
-team add player3 "player3" 
-team add player4 "player4" 
+#team add player1 "player1"
+#team add player2 "player2" 
+#team add player3 "player3" 
+#team add player4 "player4" 
+
+scoreboard players set @a mg 0
+scoreboard players set @a dvcd 0
+scoreboard players set @a DVuse 0
 
 
-function utilitaire:killdetect
+function utilitaire:load

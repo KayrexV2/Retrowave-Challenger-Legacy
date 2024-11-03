@@ -1,7 +1,7 @@
 scoreboard players add @e[type=area_effect_cloud,tag=bkeg] bkeg 1
 
-execute as @e[type=area_effect_cloud,tag=bkeg] at @s run scoreboard players add @a[limit=1,scores={mana=..61},distance=..1] mana 3
-execute as @e[type=area_effect_cloud,tag=bkeg] at @s run scoreboard players set @a[limit=1,scores={mana=65..},distance=..1] mana 64
+execute as @e[type=area_effect_cloud,tag=bkeg] at @s run scoreboard players add @a[limit=1,scores={mana=..126},distance=..1] mana 4
+execute as @e[type=area_effect_cloud,tag=bkeg] at @s run scoreboard players set @a[limit=1,scores={mana=121..},distance=..1] mana 120
 execute as @e[type=area_effect_cloud,tag=bkeg] at @s run scoreboard players add @a[limit=1,distance=..1] bkeg 1
 execute as @e[type=area_effect_cloud,tag=bkeg] at @s run execute as @a[limit=1,distance=1] run kill @e[type=area_effect_cloud,tag=bkeg]
 
