@@ -11,3 +11,4 @@ give @p diamond_axe[minecraft:custom_data={mg:1b,arme:1b},custom_model_data=1001
 #give @p blue_shulker_box[block_entity_data={id:"item:"}]
 
 #give @p blue_shulker_box[block_entity_data={id:"shulker_box",Items : {slot:0b,id:warped_fungus_on_a_stick},{ite} }]
+
