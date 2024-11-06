@@ -1,0 +1,13 @@
+give @p warped_fungus_on_a_stick[minecraft:custom_data={sniper:1b,arme:1b},custom_model_data=2001] 1
+give @p warped_fungus_on_a_stick[minecraft:custom_data={hs:1b,arme:1b},custom_model_data=4001] 1
+give @p bow[minecraft:custom_data={ae:1b,arme:1b},custom_model_data=101,enchantments={levels:{"minecraft:power":4,"minecraft:punch":2},show_in_tooltip:false},enchantment_glint_override=false] 1
+give @p crossbow[minecraft:custom_data={autopercuteur:1b,arme:1b},custom_model_data=101,charged_projectiles=[{id:"minecraft:arrow",count:1}],enchantments={levels:{"minecraft:quick_charge":5,"minecraft:piercing":3,"minecraft:infinity":1},show_in_tooltip:false},enchantment_glint_override=false] 1
+give @p bow[minecraft:custom_data={af:1b,arme:1b}] 1
+give @p warped_fungus_on_a_stick[minecraft:custom_data={mk:1b,arme:1b},custom_model_data=3001] 1
+give @p warped_fungus_on_a_stick[minecraft:custom_data={pk1:1b,arme:1b},custom_model_data=1001] 1
+give @p ender_eye[minecraft:custom_data={v21:1b,arme:1b},custom_model_data=2001] 1
+give @p diamond_axe[minecraft:custom_data={mg:1b,arme:1b},custom_model_data=1001] 1
+
+#give @p blue_shulker_box[block_entity_data={id:"item:"}]
+
+#give @p blue_shulker_box[block_entity_data={id:"shulker_box",Items : {slot:0b,id:warped_fungus_on_a_stick},{ite} }]

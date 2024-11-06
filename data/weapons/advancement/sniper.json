@@ -19,7 +19,7 @@
               "predicate": {
                 "equipment": {
                   "mainhand": {
-                    "components":{
+                    "predicates":{
                       "minecraft:custom_data":  "{sniper:1b}"
                     }
                   }

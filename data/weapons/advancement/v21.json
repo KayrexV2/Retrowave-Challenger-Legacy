@@ -7,7 +7,7 @@
           "items": [
             "minecraft:ender_eye"
           ],
-          "components":{
+          "predicates":{
             "minecraft:custom_data":  "{v21:1b}"
           }
         }

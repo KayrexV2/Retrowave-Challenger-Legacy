@@ -9,7 +9,7 @@
             "equipment": {
               "mainhand": {
                 "items": ["minecraft:diamond_axe"],
-                "components":{
+                "predicates":{
                   "minecraft:custom_data":  "{mg:1b}"
                 }
               }

@@ -7,7 +7,7 @@
          "items": [
             "minecraft:bow"
           ],
-          "components": {
+          "predicates": {
             "minecraft:custom_data": "{ae:1b}"
           }
       }
