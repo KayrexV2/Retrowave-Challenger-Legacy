@@ -13,7 +13,7 @@ execute as @e[type=armor_stand,tag=stbalise_sol] run tag @s add stop_sounds_star
 #tuer les anciens skin
 execute as @e[type=armor_stand,tag=stbalise_sol] run kill @e[type=armor_stand,tag=stbalise]
 
-execute as @e[type=armor_stand,tag=stbalise_sol,tag=!stbaliseur_skin] at @s run summon item_display ~ ~0.38 ~ {Tags:[stbalise_pied_ouvert],item:{id:"minecraft:warped_fungus_on_a_stick",count:1, components:{"minecraft:custom_model_data":10002,}},item_display:"gui",transformation:{translation:[0f,0f,0.4f],left_rotation:[0f,0f,0f,1f],scale:[1.2f,1.2f,1.2f],right_rotation:[0f,0f,0f,1f]}}
+execute as @e[type=armor_stand,tag=stbalise_sol,tag=!stbaliseur_skin] at @s run summon item_display ~ ~0.38 ~ {Tags:[stbalise_pied_ouvert],item:{id:"minecraft:warped_fungus_on_a_stick",count:1, components:{"minecraft:custom_model_data":{strings:["10002"]}}},item_display:"gui",transformation:{translation:[0f,0f,0.4f],left_rotation:[0f,0f,0f,1f],scale:[1.2f,1.2f,1.2f],right_rotation:[0f,0f,0f,1f]}}
 execute as @e[type=armor_stand,tag=stbalise_sol] run kill @e[type=item_display,tag=stbalise_beau]
 
 # summon new skin

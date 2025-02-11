@@ -6,4 +6,4 @@ scoreboard players set @a kd 0
 
 scoreboard objectives add ramdom dummy
 
-function utilitaire:killdetect
+function utilitaire:killdetect/killdetect

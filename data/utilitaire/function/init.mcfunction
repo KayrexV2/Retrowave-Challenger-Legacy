@@ -32,6 +32,8 @@ scoreboard objectives add stat-kill-player4 dummy
 scoreboard players set @a mg 0
 scoreboard players set @a dvcd 0
 scoreboard players set @a DVuse 0
+scoreboard players set @a rc 0
+scoreboard players set @a pkcd 0
 
 
 function utilitaire:load

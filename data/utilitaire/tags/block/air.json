@@ -15,7 +15,6 @@
 	"#minecraft:saplings",
 	"#minecraft:signs",
 	"#minecraft:small_flowers",
-	"#minecraft:tall_flowers",
 	"minecraft:void_air",
 	"#minecraft:wall_signs",
     "minecraft:water",
@@ -114,7 +113,11 @@
 	"tripwire",
 	"piston_head",
 	"#doors",
-	"iron_bars"
+	"iron_bars",
+  "pale_hanging_moss",
+  "pale_moss_carpet",
+  "#saplings",
+  "resin_clump"
 ]
 
 }

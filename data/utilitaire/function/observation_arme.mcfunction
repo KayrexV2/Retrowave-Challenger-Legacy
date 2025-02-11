@@ -1,3 +1,6 @@
+# advancement si il y a
+advancement revoke @s only utilitaire:observation_arme
+advancement revoke @s only utilitaire:observation_arme_endereye
 # Slot 0
 execute as @s unless data entity @s Inventory[{Slot:0b}] run tag @s add inspec-arme1
 execute as @s[tag=inspec-arme1] run item replace entity @s hotbar.0 from entity @s weapon.offhand
@@ -76,7 +79,7 @@ tag @s remove inspec-arme9
 execute as @s[tag=inspec-arme-vide] at @s run summon minecraft:marker ^ ^1 ^1 {Tags:[inspec_arme_marker]}
 execute as @e[type=marker, tag=inspec_arme_marker] at @s unless block ~ ~ ~ #utilitaire:air run function utilitaire:tp_air
 
-execute at @s[tag=inspec-arme-vide] run execute as @e[type=minecraft:marker,tag=inspec_arme_marker,limit=1,sort=nearest] at @s run summon minecraft:item ~ ~ ~ {Item:{id:"minecraft:stone_button",components:{custom_data:{inspec_arme_item:1b}}}}
+execute at @s[tag=inspec-arme-vide] run execute at @e[type=minecraft:marker,tag=inspec_arme_marker,limit=1,sort=nearest] run summon minecraft:item ~ ~ ~ {Item:{id:"minecraft:stone_button",components:{custom_data:{inspec_arme_item:1b}}}}
 kill @e[type=marker, tag=inspec_arme_marker]
 
 execute as @s[tag=inspec-arme-vide] at @s run execute as @e[type=item,sort=nearest,distance=..3] if items entity @s container.0 stone_button[minecraft:custom_data={inspec_arme_item:1b}] run data modify entity @s Item set from entity @p[tag=inspec-arme-vide] Inventory[{Slot:-106b}]

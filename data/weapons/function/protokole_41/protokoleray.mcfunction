@@ -16,7 +16,7 @@ execute as @e[type=area_effect_cloud,tag=pk1] at @s unless block ~ ~ ~ #utilitai
 execute as @e[type=area_effect_cloud,tag=pk1] at @s unless block ~ ~ ~ #utilitaire:air run tag @s add pkmure
 
 # dgts
-execute as @e[type=area_effect_cloud,tag=pk,tag=!pkmure] at @s run execute as @e[tag=mob,dx=1.5,dz=1.4,dy=1.5] run tag @s add pk
+execute as @e[type=area_effect_cloud,tag=pk,tag=!pkmure] at @s run execute as @e[tag=mob,dx=2,dz=2,dy=2] run tag @s add pk
 execute as @e[tag=mob,tag=pk] run damage @s 30 player_attack by @a[scores={rc=1..},tag=!pkcd,tag=pk1use,limit=1,sort=nearest]
 
 execute as @e[type=area_effect_cloud,tag=pk1,tag=!pkmure] at @s run execute as @e[tag=mob,dx=2.1,dz=2.1,dy=1.4,tag=!pk,tag=!pktarget] run tag @s add pk1
