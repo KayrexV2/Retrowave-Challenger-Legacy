@@ -22,7 +22,12 @@ execute as @s[scores={mana=30..},tag=snipfire,tag=!snipcd] unless predicate util
 execute if predicate utilitaire:sneak at @s run tp @s[scores={mana=30..},tag=snipfire] ~ ~ ~ ~ ~-10
 execute unless predicate utilitaire:sneak at @s run tp @s[scores={mana=30..},tag=snipfire] ~ ~ ~ ~ ~-17
 
-execute as @s[scores={mana=30..},tag=snipfire] run scoreboard players remove @s mana 30
+# changement skin recul et chauffe
+execute as @s[scores={mana=30..},tag=snipfire,tag=!snipcd, nbt={SelectedItem:{id:"minecraft:warped_fungus_on_a_stick",components:{"minecraft:custom_data":{sniper:1b},"minecraft:custom_model_data":{strings:["2001"]}}}},tag=!bkdback,tag=!bkddeant] unless predicate utilitaire:sneak run item replace entity @s weapon with warped_fungus_on_a_stick[ custom_data={arme:1b,sniper:1b},custom_model_data={strings:["2007"]}]
+execute as @s[scores={mana=30..},tag=snipfire,tag=!snipcd, nbt={SelectedItem:{id:"minecraft:warped_fungus_on_a_stick",components:{"minecraft:custom_data":{sniper:1b},"minecraft:custom_model_data":{strings:["2002"]}}}},tag=!bkdback,tag=!bkddeant] if predicate utilitaire:sneak run item replace entity @s weapon with warped_fungus_on_a_stick[ custom_data={arme:1b,sniper:1b},custom_model_data={strings:["2006"]}]
+
+tag @s[scores={mana=30..},tag=snipfire,tag=!snipcd] add reculsnip
+execute as @s[scores={mana=30..},tag=snipfire,tag=!snipcd] run schedule function weapons:sniper/reculfin 12t
 
 # cooldawn
 
@@ -34,6 +39,11 @@ tag @s[scores={mana=30..}] add snipcd
 scoreboard players set @s[scores={pkcd=0,mana=30..}] pkcd 1
 execute as @s[tag=snipcd] run function weapons:sniper/cd
 scoreboard players set @s[scores={mana=30..}] ramdom 0
+# enlever energie
+execute as @s[scores={mana=30..},tag=snipfire] run scoreboard players remove @s mana 30
+
+
+
 tag @s[tag=snipfire] remove snipfire
 scoreboard players set @s clickdroit 0
 advancement revoke @s only weapons:sniper

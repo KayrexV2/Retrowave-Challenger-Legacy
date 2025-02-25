@@ -7,6 +7,7 @@ give @p warped_fungus_on_a_stick[minecraft:custom_data={mk:1b,arme:1b},custom_mo
 give @p warped_fungus_on_a_stick[minecraft:custom_data={pk1:1b,arme:1b},custom_model_data={strings:['1001']}] 1
 give @p ender_eye[minecraft:custom_data={v21:1b,arme:1b},custom_model_data={strings:['2001']}] 1
 give @p diamond_axe[minecraft:custom_data={mg:1b,arme:1b},custom_model_data={strings:['1001']}] 1
+give @p warped_fungus_on_a_stick[minecraft:custom_data={br:1b,arme:1b}] 1
 
 #give @p blue_shulker_box[block_entity_data={id:"item:"}]
 

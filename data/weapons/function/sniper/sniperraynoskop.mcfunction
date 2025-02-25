@@ -24,5 +24,4 @@ execute if score @a[scores={rc=1..,ramdom=5},limit=1,tag=snipfire] rc matches 1.
 execute if score @a[scores={rc=1..,ramdom=6},limit=1,tag=snipfire] rc matches 1..120 positioned ^-0.09 ^0.09 ^0.5 run function weapons:sniper/sniperraynoskop
 
 execute as @a[scores={rc=120..},tag=snipfire] run tag @e[tag=mob,tag=sniptarget] remove sniptarget 
-execute as @a[scores={rc=120}] run say yes
 scoreboard players set @a[scores={rc=120..},tag=snipfire] rc 0
