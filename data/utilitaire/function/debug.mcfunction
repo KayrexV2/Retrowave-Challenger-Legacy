@@ -6,4 +6,7 @@ scoreboard players set @a kd 0
 
 scoreboard objectives add ramdom dummy
 
+tag @a remove skin_verif
+
+
 function utilitaire:killdetect/killdetect

@@ -46,5 +46,13 @@ scoreboard objectives add sniperkill dummy
 
 scoreboard objectives add mainkill dummy
 
+scoreboard objectives add hs dummy
+scoreboard objectives add hskill dummy
+scoreboard players set @a hs 0
+
+tag @a add skin_snip1
+tag @a add skin_pk1
+tag @a add skin_mk1
+
 tag @a remove pk1use2
 tag @a remove pk1use

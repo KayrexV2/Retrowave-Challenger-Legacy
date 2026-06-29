@@ -6,8 +6,6 @@ execute as @s[scores={mana=..119}] run item replace entity @s weapon.mainhand wi
 # particules
 execute as @s[scores={mana=..119}] run particle dust{color:[0.65,0.65,1.0],scale:1} ^-0.5 ^1.2 ^0.5 0.1 0.1 0.1 0.001 30 force
 
-
-
 # fin
 execute as @s[scores={mana=..119}] run scoreboard players add @s mana 30
 execute as @s[scores={mana=120..}] run scoreboard players set @s mana 120

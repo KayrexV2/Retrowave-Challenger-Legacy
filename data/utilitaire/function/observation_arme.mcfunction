@@ -93,4 +93,4 @@ tag @s[tag=inspec-arme-vide] remove inspec-arme-vide
 #item modify entity @s weapon {function:"minecraft:set_components", components: {custom_data:{arme:1b}}}
 
 # détécter un item avec un tag spé au sol
-#execute as @e[type=item] if data entity @s Item.components."minecraft:custom_data".inspec_arme_item run say yes
+#execute as @e[type=item] if data entity @s Item.components."minecraft:custom_data".inspec_arme_item run say yesnnnn

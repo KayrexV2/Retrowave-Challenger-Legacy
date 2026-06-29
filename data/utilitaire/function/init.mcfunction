@@ -24,6 +24,11 @@ scoreboard objectives add stat-kill-player2 dummy
 scoreboard objectives add stat-kill-player3 dummy
 scoreboard objectives add stat-kill-player4 dummy
 
+scoreboard objectives add SelectedItemSlot dummy
+scoreboard objectives add SelectedItemSlot2 dummy
+scoreboard players set @a SelectedItemSlot 0
+scoreboard players set @a SelectedItemSlot2 0
+
 #team add player1 "player1"
 #team add player2 "player2" 
 #team add player3 "player3" 

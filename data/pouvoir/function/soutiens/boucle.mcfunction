@@ -1,6 +1,6 @@
 # tourner machine
 execute as @e[type=minecraft:item_display,tag=bouclier_it] at @s run tp @s ~ ~ ~ ~1 ~
-
+execute as @e[type=minecraft:item_display,tag=bouclier_it] run data merge entity @s {teleport_duration:2}
 # score st stbalise_sol
 scoreboard players add @e[type=armor_stand,tag=stbalise_sol,tag=!finboucle] st 1
 
